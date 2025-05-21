@@ -2,6 +2,8 @@ Rails.application.routes.draw do
   get "hello/index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
+# 루트 경로를 hello#index로 설정
+  root to: "hello#index"
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
   # Can be used by load balancers and uptime monitors to verify that the app is live.
   get "up" => "rails/health#show", as: :rails_health_check
